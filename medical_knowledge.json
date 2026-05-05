@@ -1,0 +1,92 @@
+{
+  "hemoglobin": {
+    "standard_name": "Hemoglobin",
+    "aliases": ["hb", "hgb", "hemglobin", "haemoglobin", "haemoglobin (hb)"],
+    "standard_unit": "g/dL",
+    "explanations": {
+      "low": "Low hemoglobin indicates a reduced number of red blood cells, which may relate to anemia.",
+      "high": "High hemoglobin means a higher-than-normal red blood cell count, which can occur with dehydration or other conditions.",
+      "normal": "Hemoglobin levels are within the normal, healthy range."
+    }
+  },
+  "wbc": {
+    "standard_name": "White Blood Cells (WBC)",
+    "aliases": ["wbc", "white blood cell", "leukocyte", "tlc", "total leukocyte count"],
+    "standard_unit": "/uL",
+    "explanations": {
+      "low": "A low white blood cell count may indicate a weakened immune system.",
+      "high": "A high white blood cell count typically suggests the body is fighting an infection or inflammation.",
+      "normal": "White blood cell count is normal, indicating a stable immune system."
+    }
+  },
+  "rbc": {
+    "standard_name": "Red Blood Cells (RBC)",
+    "aliases": ["rbc", "red blood cell", "erythrocyte", "tec"],
+    "standard_unit": "million/uL",
+    "explanations": {
+      "low": "A low red blood cell count may contribute to feelings of fatigue or anemia.",
+      "high": "A high red blood cell count might thicken the blood, which can happen due to low oxygen levels or dehydration.",
+      "normal": "Red blood cell count is within the healthy reference range."
+    }
+  },
+  "platelets": {
+    "standard_name": "Platelets",
+    "aliases": ["plt", "platelet count", "thrombocytes", "plat"],
+    "standard_unit": "lacs/cumm",
+    "explanations": {
+      "low": "Low platelets can lead to easier bruising or difficulty stopping bleeding.",
+      "high": "A high platelet count means your blood may clot more easily than normal.",
+      "normal": "Platelet count is healthy and normal."
+    }
+  },
+  "hematocrit": {
+    "standard_name": "Hematocrit",
+    "aliases": ["hct", "pcv", "packed cell volume", "crit"],
+    "standard_unit": "%",
+    "explanations": {
+      "low": "A low hematocrit percentage often goes hand-in-hand with low hemoglobin and anemia.",
+      "high": "A high hematocrit percentage means your blood has a higher proportion of red blood cells, often due to dehydration.",
+      "normal": "Hematocrit percentage is within the expected range."
+    }
+  },
+  "glucose_fasting": {
+    "standard_name": "Fasting Blood Sugar (Glucose)",
+    "aliases": ["fbs", "glucose", "blood sugar", "fasting glucose", "sugar fasting"],
+    "standard_unit": "mg/dL",
+    "explanations": {
+      "low": "Low fasting blood sugar (hypoglycemia) can cause dizziness or shakiness.",
+      "high": "Elevated fasting blood sugar may indicate insulin resistance or a risk for diabetes. Dietary adjustments may be recommended.",
+      "normal": "Fasting blood sugar is in the optimal range."
+    }
+  },
+  "total_cholesterol": {
+    "standard_name": "Total Cholesterol",
+    "aliases": ["cholesterol", "chol", "total chol", "lipid", "tc"],
+    "standard_unit": "mg/dL",
+    "explanations": {
+      "low": "Total cholesterol is unusually low, which is generally fine but can sometimes relate to underlying nutritional issues.",
+      "high": "High total cholesterol indicates excess fats in the blood, which may increase cardiovascular risk over time.",
+      "normal": "Total cholesterol levels are within the healthy target range."
+    }
+  },
+  "creatinine": {
+    "standard_name": "Creatinine",
+    "aliases": ["creat", "serum creatinine", "creatinin"],
+    "standard_unit": "mg/dL",
+    "explanations": {
+      "low": "Low creatinine is generally not a cause for concern and may relate to low muscle mass.",
+      "high": "Elevated creatinine levels may suggest the kidneys are working harder than usual to filter waste.",
+      "normal": "Creatinine levels indicate normal kidney function."
+    }
+  },
+  "tsh": {
+    "standard_name": "Thyroid Stimulating Hormone (TSH)",
+    "aliases": ["tsh", "thyroid", "thyrotropin"],
+    "standard_unit": "mIU/L",
+    "explanations": {
+      "low": "A low TSH level often suggests an overactive thyroid (hyperthyroidism).",
+      "high": "A high TSH level often suggests an underactive thyroid (hypothyroidism).",
+      "normal": "Thyroid hormone levels are balanced."
+    }
+  }
+}
